@@ -103,7 +103,7 @@ When you’re satisfied that these are the changes you want to submit, click the
 Give your pull request a title and since it relates directly to an open issue, include “fixes #” and the issue number in the title. Write a brief description of your changes.	pr-form
 When you’re done with your message, click Create pull request!
 
-Tip: You can use emoji and drag and drop images and gifs onto comments and Pull Requests.
+> ヒント: コメントやプルリクエストには絵文字が使えますし、ドラッグアンドドロップで画像とかGifも貼り付けられますよ。
 
 Merge your Pull Request
 It’s time to bring your changes together – merge your readme-edits branch into the master branch.
