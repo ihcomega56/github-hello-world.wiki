@@ -105,15 +105,14 @@ When you’re done with your message, click Create pull request!
 
 > ヒント: コメントやプルリクエストには絵文字が使えますし、ドラッグアンドドロップで画像とかGifも貼り付けられますよ。
 
-Merge your Pull Request
-It’s time to bring your changes together – merge your readme-edits branch into the master branch.
+### プルリクエストのマージ
+さぁ、加えた変更を統合しましょう。`readme-edits`ブランチを`master`ブランチにマージします。
 
-Click the green button to merge the changes into master.
-Click Confirm merge.
-Go ahead and delete the branch, since its changes have been incorporated, with the Delete branch button in the purple box.
-merge delete
+1. `master`へマージするため、緑色のボタンをクリックして下さい。
+1. **Confirm merge**ボタンをクリックして下さい。
+1. 変更が取り込まれたので、そのまま紫色のボックス内にある**Delete branch**ボタンを押してブランチを削除して下さい。
 
-If you revisit the issue you opened, it’s now closed! Because you included “fixes #1” in your Pull Request title, GitHub took care of closing that issue when the Pull Request was merged!
+再度イシューを確認すると、クローズされています！プルリクエストのタイトルに“fixes #1”と書いたため、マージされたタイミングを見計らってGitHubがイシューをクローズしたのです！
 
 ### おめでとうございます！  
 
