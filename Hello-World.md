@@ -106,7 +106,7 @@ _クリックで画像を拡大_
 
 ステップ|スクリーンショット
 -------|--------------
-サイドバーからプルリクエストのアイコンをクリックして<br>プルリクエストのページに飛んだら、<br>緑色の**New pull request**ボタンをクリックして下さい。|![create pr](https://cloud.githubusercontent.com/assets/1305617/2543808/73059f0a-b5f7-11e3-928e-745e9f9a5c75.gif)
+サイドバーからプルリクエストのアイコンを<br>クリックしてプルリクエストのページに飛んだら、<br>緑色の**New pull request**ボタンを<br>クリックして下さい。|![create pr](https://cloud.githubusercontent.com/assets/1305617/2543808/73059f0a-b5f7-11e3-928e-745e9f9a5c75.gif)
 コピー元にあたる`master`と比較するため、<br>作った`readme-edits`ブランチを選択して下さい。|![branch](https://guides.github.com/activities/hello-world/pick-branch.png)
 比較用ページで差分を見比べ、<br>思った通りの変更内容となっていることを<br>確認して下さい。|![diff](https://guides.github.com/activities/hello-world/diff.png)
 変更内容が問題ないことを確認したら、<br>緑色の大きな**Create Pull Request**ボタンをクリックして下さい。|![create-pull](https://guides.github.com/activities/hello-world/create-pr.png)
