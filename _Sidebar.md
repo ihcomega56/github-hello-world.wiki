@@ -1,0 +1,1 @@
+[イントロダクション](https://github.com/ihcomega56/github-hello-world/wiki/Hello-World#%E3%82%A4%E3%83%B3%E3%83%88%E3%83%AD%E3%83%80%E3%82%AF%E3%82%B7%E3%83%A7%E3%83%B3)
