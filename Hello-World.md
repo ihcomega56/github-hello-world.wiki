@@ -96,12 +96,12 @@ _クリックで画像を拡大_
 
 ステップ|スクリーンショット
 -------|--------------
-Click the  Pull Request icon on the sidebar, then from the Pull Request page, click the green New pull request button.	create pr
-Select the branch you made, readme-edits, to compare with master (the original).	branch
-Look over your changes in the diffs on the Compare page, make sure they’re what you want to submit.	diff
-When you’re satisfied that these are the changes you want to submit, click the big green Create Pull Request button.	create-pull
-Give your pull request a title and since it relates directly to an open issue, include “fixes #” and the issue number in the title. Write a brief description of your changes.	pr-form
-When you’re done with your message, click Create pull request!
+サイドバーからプルリクエストのアイコンをクリックしてプルリクエストのページに飛んだら、緑色の**New pull request**ボタンをクリックして下さい。|![create pr](https://cloud.githubusercontent.com/assets/1305617/2543808/73059f0a-b5f7-11e3-928e-745e9f9a5c75.gif)
+コピー元にあたる`master`と比較するため、作った`readme-edits`ブランチを選択して下さい。|![branch](https://guides.github.com/activities/hello-world/pick-branch.png)
+比較用ページで差分を見比べ、思った通りの変更内容となっていることを確認して下さい。|![diff](https://guides.github.com/activities/hello-world/diff.png)
+変更内容が問題ないことを確認したら、緑色の大きな*Create Pull Request**ボタンがあるのでクリックして下さい。|![create-pull](https://guides.github.com/activities/hello-world/create-pr.png)
+プルリクエストにタイトルをつけます。オープンしたイシューに関連するものなので、“fixes #”の後にイシュー番号を続けたものを一緒に書いておいて下さい。加えた変更について簡単な説明も書きましょう。|![pr-form](https://guides.github.com/activities/hello-world/pr-form.png)
+メッセージが書き終わったら、**Create pull request**をクリックして下さい！
 
 > ヒント: コメントやプルリクエストには絵文字が使えますし、ドラッグアンドドロップで画像とかGifも貼り付けられますよ。
 
