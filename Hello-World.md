@@ -106,11 +106,11 @@ _クリックで画像を拡大_
 
 ステップ|スクリーンショット
 -------|--------------
-サイドバーからプルリクエストのアイコンをクリックしてプルリクエストのページに飛んだら、緑色の**New pull request**ボタンをクリックして下さい。|![create pr](https://cloud.githubusercontent.com/assets/1305617/2543808/73059f0a-b5f7-11e3-928e-745e9f9a5c75.gif)
-コピー元にあたる`master`と比較するため、作った`readme-edits`ブランチを選択して下さい。|![branch](https://guides.github.com/activities/hello-world/pick-branch.png)
-比較用ページで差分を見比べ、思った通りの変更内容となっていることを確認して下さい。|![diff](https://guides.github.com/activities/hello-world/diff.png)
-変更内容が問題ないことを確認したら、緑色の大きな**Create Pull Request**ボタンがあるのでクリックして下さい。|![create-pull](https://guides.github.com/activities/hello-world/create-pr.png)
-プルリクエストにタイトルをつけます。オープンしたイシューに関連するものなので、“fixes #”の後にイシュー番号を続けたものを一緒に書いておいて下さい。加えた変更について簡単な説明も書きましょう。|![pr-form](https://guides.github.com/activities/hello-world/pr-form.png)
+サイドバーからプルリクエストのアイコンをクリックして<br>プルリクエストのページに飛んだら、<br>緑色の**New pull request**ボタンをクリックして下さい。|![create pr](https://cloud.githubusercontent.com/assets/1305617/2543808/73059f0a-b5f7-11e3-928e-745e9f9a5c75.gif)
+コピー元にあたる`master`と比較するため、<br>作った`readme-edits`ブランチを選択して下さい。|![branch](https://guides.github.com/activities/hello-world/pick-branch.png)
+比較用ページで差分を見比べ、<br>思った通りの変更内容となっていることを<br>確認して下さい。|![diff](https://guides.github.com/activities/hello-world/diff.png)
+変更内容が問題ないことを確認したら、<br>緑色の大きな**Create Pull Request**ボタンをクリックして下さい。|![create-pull](https://guides.github.com/activities/hello-world/create-pr.png)
+プルリクエストにタイトルをつけます。<br>オープンしたイシューに関連するものなので、<br>“fixes #”の後にイシュー番号を続けたものを<br>一緒に書いておいて下さい。<br>加えた変更について簡単な説明も書きましょう。|![pr-form](https://guides.github.com/activities/hello-world/pr-form.png)
 メッセージが書き終わったら、**Create pull request**をクリックして下さい！
 
 > ヒント: コメントやプルリクエストには絵文字が使えますし、ドラッグアンドドロップで画像とかGifも貼り付けられますよ。
